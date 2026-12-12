@@ -4,7 +4,7 @@
 
 Bir veri kümesi üzerinde üç problem: **sınıflandırma**, **regresyon** ve **kümeleme**.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AysenurGunduz/bmm4111-student-depression/blob/main/BMM4111_ML_Donem_Odevi.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AysenurGunduz/bmm4111-student-depression/blob/main/bmm4111_student_depression.ipynb)
 
 ## Veri kümesi
 **Student Depression Detection Dataset**: 4.464 öğrenci, 12 özellik ve `Depression` hedefi.
@@ -19,7 +19,7 @@ Bir veri kümesi üzerinde üç problem: **sınıflandırma**, **regresyon** ve 
 
 ## Depo içeriği
 ```
-BMM4111_ML_Donem_Odevi.ipynb   # tüm kod, açıklamalar ve çıktılar
+bmm4111_student_depression.ipynb   # tüm kod, açıklamalar ve çıktılar
 Student_Depression_Dataset.csv # veri dosyası
 README.md
 ```
@@ -34,7 +34,7 @@ README.md
 git clone https://github.com/AysenurGunduz/bmm4111-student-depression.git
 cd bmm4111-student-depression
 pip install "scikit-learn>=1.5" pandas numpy matplotlib seaborn jupyter
-jupyter notebook BMM4111_ML_Donem_Odevi.ipynb
+jupyter notebook bmm4111_student_depression.ipynb
 ```
 
 ## Yeniden üretilebilirlik
